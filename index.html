@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AgriDoc | ಕೃಷಿಮಿತ್ರ – Your Smart Farming Companion</title>
+    <meta
+      name="description"
+      content="AgriDoc (ಕೃಷಿಮಿತ್ರ) is your smart farming companion helping farmers scan plant diseases, get safe crop care suggestions, explore English and Kannada guides, and talk with AgriDoc AI."
+    />
+    <meta property="og:title" content="AgriDoc | ಕೃಷಿಮಿತ್ರ – Your Smart Farming Companion" />
+    <meta
+      property="og:description"
+      content="Healthy Crops. Happy Farmers. Smarter Agriculture. AI plant disease detection, smart crop care suggestions, and bilingual English & Kannada guidance."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23164B35'/%3E%3Cpath d='M48 16C31 16 18 27 18 44c0 2.5.4 4.8 1.1 6.8 1.9.7 4.2 1.2 6.9 1.2 16.5 0 24-12.5 24-30v-6h-2Z' fill='%2375C978'/%3E%3Cpath d='M18 46c7-7 16-14 27-21' stroke='%23164B35' stroke-width='2.6' stroke-linecap='round' fill='none' opacity='0.55'/%3E%3Crect x='29.5' y='23' width='5' height='15' rx='2' fill='%23FFF9EF'/%3E%3Crect x='24.5' y='28' width='15' height='5' rx='2' fill='%23FFF9EF'/%3E%3C/svg%3E"
+    />
+    <link
+      rel="apple-touch-icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23164B35'/%3E%3Cpath d='M48 16C31 16 18 27 18 44c0 2.5.4 4.8 1.1 6.8 1.9.7 4.2 1.2 6.9 1.2 16.5 0 24-12.5 24-30v-6h-2Z' fill='%2375C978'/%3E%3Crect x='29.5' y='23' width='5' height='15' rx='2' fill='%23FFF9EF'/%3E%3Crect x='24.5' y='28' width='15' height='5' rx='2' fill='%23FFF9EF'/%3E%3C/svg%3E"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Noto+Sans+Kannada:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('flora_theme_v1');
+          var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+          var isDark = saved === 'dark' || ((saved === null || saved === 'system') && prefersDark);
+          if (isDark) {
+            document.documentElement.classList.add('dark');
+            document.documentElement.style.colorScheme = 'dark';
+          } else {
+            document.documentElement.classList.remove('dark');
+            document.documentElement.style.colorScheme = 'light';
+          }
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body class="bg-[#FFF9EF] text-[#142B20] dark:bg-[#101B16] dark:text-[#F2F8F3] antialiased transition-colors duration-300 selection:bg-[#DFF5E4] selection:text-[#164B35] dark:selection:bg-[#2A4235] dark:selection:text-[#A8E8B8]">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

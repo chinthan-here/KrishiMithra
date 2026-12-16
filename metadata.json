@@ -1,0 +1,6 @@
+{
+  "name": "KrishiMitra — Plant Disease Guide",
+  "description": "A simple, mobile-first bilingual (English & Kannada) plant disease reference and farming guide to help farmers identify symptoms, prevent crop diseases, and protect harvests.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
